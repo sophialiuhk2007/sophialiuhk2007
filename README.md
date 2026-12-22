@@ -1,56 +1,51 @@
-# Hi, I'm Sophia 👋
+# Sophia Liu
 
-I study **Computer Science, Mathematics and Statistics at Harvard**. I'm interested in
-**machine learning for biology**, **cryptography** and **ML theory**.
+Harvard College '29, studying Computer Science, Mathematics and Statistics. I work on ML theory,
+quantitative methods and probabilistic modeling: compressing large models without data, learning
+parameters of stochastic simulations by differentiating through them, and generative models with
+coarse-to-fine structure.
 
-## Research
+## Featured work
 
-- **Klein Lab** and **Sompolinsky Lab**, Harvard
-- **Learning cell-adhesion energies with autodiff (Summer 2026).** I use JAX to differentiate through
-  cell-sorting simulations and learn the adhesion energy matrix that produces a target multicellular
-  pattern. [`autodiff-adhesion-patterning`](https://github.com/sophialiuhk2007/autodiff-adhesion-patterning)
-  is a limited public preview of this work.
-- **RG flow matching for disordered protein regions.** Flow matching with a renormalization-group
-  (coarse-to-fine) structure for long intrinsically disordered protein regions: train on short regions,
-  generate long ones. *(private)*
-- **Coarse-to-fine diffusion for text (CS 2243 team project).** We replicate Bayesian
-  information-restricted diffusion (BIRD) on MNIST and CelebA64, and test whether renormalization-group
-  style generation works for text. *(private)*
-- **Reader-Weighted Rounding (CS 2420 team project).** A calibration-free rounding rule for 3-bit LLM
-  weights that keeps an existing quantization grid and only chooses floor or ceiling for each weight.
+- **Reader-Weighted Rounding** (CS 2420 team project). Calibration-free 3-bit rounding for LLM weights:
+  keep the quantization grid, pick floor or ceiling per weight to minimize the logit error seen by the
+  unembedding. Qwen2.5-7B WikiText-2 perplexity **11.99 → 8.78** vs round-to-nearest on the same grid,
+  with no calibration data. *(private; code on request)*
+- **[Learning cell-adhesion energies with JAX autodiff](https://github.com/sophialiuhk2007/autodiff-adhesion-patterning)**
+  (Klein Lab, Harvard Medical School). Gradient descent through a cell-sorting simulation to learn the
+  adhesion-energy matrix that produces a target multicellular pattern. Public preview of Summer 2026 work.
+- **RG flow matching for long disordered proteins.** Coarse-to-fine (DCT-level) flow matching with an
+  analytic polymer power-law prior, trained on protein regions of ≤150 residues and tested for length
+  extrapolation under a pre-registered protocol. At 400–800 residues it beats EigenFold and plain flow
+  matching on radius-of-gyration error (13.8% vs 35.0% and 57.9%), but not a simple analytic size law.
   *(private)*
+- **What do diffusion models compute?** (CS 2243 team project). We replicated Bayesian information-restricted
+  diffusion on MNIST and CelebA64 (median sample correlation with trained DiT/UNet within ~0.04 of the paper),
+  and found that coarse-to-fine unmasking lowers a masked diffusion LM's NLL by 0.12 nats/token at 16 steps
+  but degrades sample quality. *(private)*
+- **[Did Harvard's A-grade cap change enrollment?](https://github.com/sophialiuhk2007/hodp-grade-cap-enrollment)**
+  (Harvard Open Data Project). Matched-course panel on 2022–2026 registrar data with pre-trend benchmarks;
+  most student theories are not supported, and "20% + 4" permits roughly 37% A's on the real class-size
+  distribution.
 
-Most of my research code is in private lab repositories or tied to manuscripts in preparation, so my
-contribution graph shows only part of my work. I'm happy to share more on request.
+Research affiliations: Klein Lab (HMS) and Sompolinsky Lab (Harvard). Much of my research code lives in
+private lab or course repositories; I'm happy to share more on request.
 
 ## Post-quantum cryptography: Quip Network
 
-I implement and optimize **SHRINCS** hash-based post-quantum signatures (WOTS-C, FORS-C) for on-chain
-verification. The work so far covers:
+I implement and optimize **SHRINCS** hash-based signatures (WOTS-C, FORS-C) for on-chain verification:
+Solidity verifiers with gas optimization, a Rust signer/verifier that generates the test vectors, and WASM
+bindings. The work is on release branches, so it does not show on my contribution graph:
+[hashsigs-solidity commits](https://github.com/QuipNetwork/hashsigs-solidity/commits/shrincs-forsc/?author=sophialiuhk2007) ·
+[hashsigs-rs commits](https://github.com/QuipNetwork/hashsigs-rs/commits/shrincs-main/?author=sophialiuhk2007).
 
-- Solidity verifiers for the stateful and stateless signing paths, with gas measurement and optimization
-- A Rust signer and verifier that generates the test vectors
-- WASM bindings
-- Tests and documentation
+## Software
 
-| Repository | My work |
+| Project | |
 |---|---|
-| [hashsigs-solidity](https://github.com/QuipNetwork/hashsigs-solidity) | ~50 commits: SHRINCS verifier, FORS-C, gas measurements and optimizations, tests. [My commits →](https://github.com/QuipNetwork/hashsigs-solidity/commits/shrincs-forsc/?author=sophialiuhk2007) |
-| [hashsigs-rs](https://github.com/QuipNetwork/hashsigs-rs) | SHRINCS signer, verifier and vector generation, WASM bindings (shipped in `v0.1.0-rc1`). [My commits →](https://github.com/QuipNetwork/hashsigs-rs/commits/shrincs-main/?author=sophialiuhk2007) |
-| shrincs-solidity *(private)* | Original SHRINCS prototype: WOTS-C, stateful and stateless paths, gas harnesses |
+| [Lecture Notebook](https://github.com/sophialiuhk2007/lecture-notebook) | Browser notebook for math and statistics lectures: live math input, theorem boxes, handwriting, annotated PDFs, flashcards, LaTeX export. [Open it](https://sophialiuhk2007.github.io/lecture-notebook/) |
+| [VeriTrust Issuer Portal](https://github.com/sophialiuhk2007/credo-project-v2) | Verifiable-credentials issuer and verifier on Credo: SD-JWT over OpenID4VCI/VP, selective disclosure, Apple Wallet passes |
+| [VeriTrust Wallet](https://github.com/sophialiuhk2007/AwesomeProject) | React Native holder app for VeriTrust, on the App Store |
+| [MBTA station closures map](https://github.com/sophialiuhk2007/HODP) | HODP interactive map of MBTA service failures. [View it](https://sophialiuhk2007.github.io/HODP/) |
 
-This work lives on the SHRINCS release branches rather than `main`, so it doesn't show on my
-contribution graph. The links above go to the commit history.
-
-## Selected projects
-
-| Project | Description |
-|---|---|
-| [**Lecture Notebook**](https://github.com/sophialiuhk2007/lecture-notebook) | A notebook for math and statistics lectures that runs in the browser: live math as you type, theorem and definition boxes, handwriting, PDF readings with comments, study mode and flashcards, export to PDF or LaTeX. [Open it →](https://sophialiuhk2007.github.io/lecture-notebook/) |
-| [**VeriTrust Issuer Portal**](https://github.com/sophialiuhk2007/credo-project-v2) | Verifiable-credentials platform built on Credo: template-driven SD-JWT issuance (OpenID4VCI), selective disclosure, OpenID4VP verification and Apple Wallet passes |
-| [**VeriTrust Wallet**](https://github.com/sophialiuhk2007/AwesomeProject) | React Native holder app for VeriTrust, on the App Store |
-| [**Harvard A-grade cap & enrollment**](https://github.com/sophialiuhk2007/hodp-grade-cap-enrollment) | Harvard Open Data Project analysis of whether the "20% + 4" A-grade cap changed course enrollment |
-| [**MBTA station closures map**](https://github.com/sophialiuhk2007/HODP) | HODP interactive map of where MBTA service failures occur |
-| [**Academic VC**](https://github.com/sophialiuhk2007/academic-vc) | My first verifiable-credentials system, for academic diplomas and club memberships (2023) |
-
-**Languages and tools:** Python · JAX · NumPy/pandas · Rust · Solidity · TypeScript · React Native · Node.js
+**Tools:** Python · JAX · PyTorch · NumPy/pandas · Rust · Solidity · TypeScript · React Native
