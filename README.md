@@ -40,9 +40,9 @@ This work was accepted for two work-in-progress talks at the
 |---|---|
 | [**Lecture Notebook**](https://github.com/sophialiuhk2007/lecture-notebook) | A notebook for math and statistics lectures that runs in the browser: live math as you type, theorem and definition boxes, handwriting, PDF readings with comments, study mode and flashcards, export to PDF or LaTeX. [Open it →](https://sophialiuhk2007.github.io/lecture-notebook/) |
 | [**VeriTrust Issuer Portal**](https://github.com/sophialiuhk2007/credo-project-v2) | Verifiable-credentials platform built on Credo: template-driven SD-JWT issuance (OpenID4VCI), selective disclosure, OpenID4VP verification and Apple Wallet passes |
-| [**VeriTrust Wallet**](https://github.com/sophialiuhk2007/AwesomeProject) | React Native holder app for VeriTrust, on the App Store |
-| [**Harvard A-grade cap & enrollment**](https://github.com/sophialiuhk2007/hodp-grade-cap-enrollment) | Tested whether Harvard's new A-grade cap (20% of a class plus 4 students) changed which courses students take, using 12 terms of registrar enrollment data. Found no shift beyond normal year-to-year variation, and estimated that the cap still allows about 36% A's. |
-| [**MBTA station closures map**](https://github.com/sophialiuhk2007/HODP) | HODP interactive map of where MBTA service failures occur |
+| [**VeriTrust Wallet**](https://github.com/sophialiuhk2007/veritrust-wallet) | React Native holder app for VeriTrust, on the App Store |
+| [**Harvard A-grade cap & enrollment**](https://github.com/sophialiuhk2007/harvard-a-grade-cap-enrollment) | Tested whether Harvard's new A-grade cap (20% of a class plus 4 students) changed which courses students take, using 12 terms of registrar enrollment data. Found no shift beyond normal year-to-year variation, and estimated that the cap still allows about 36% A's. |
+| [**MBTA station closures map**](https://github.com/sophialiuhk2007/mbta-station-closures-map) | HODP interactive map of where MBTA service failures occur |
 | **HackHarvard judge scheduling** *(private)* | Judge scheduler for the HackHarvard hackathon, built on an OR-Tools CP-SAT model that assigns judges to projects across rounds. It respects track eligibility, balances judge workloads and then maximizes judges' track preferences. |
 
 For fun, I made [Manifold Studio](https://sophialiuhk2007.github.io/manifold-studio/), an app to design, generate
