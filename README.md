@@ -1,7 +1,7 @@
 # Hi, I'm Sophia 👋
 
-I study **Computer Science, Mathematics and Statistics at Harvard**. I'm interested in **probabilistic modeling**,
-**machine learning** and **cryptography**.
+I study **Computer Science, Mathematics and Statistics at Harvard**. I'm interested in **machine learning**,
+**computational biology** and **cryptography**.
 
 ## Research
 
